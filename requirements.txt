@@ -1,0 +1,4 @@
+requests==2.31.0 --hash=sha256:942c5a758f98d790eaed1a29cb6eefc7ffb0d1cf7af05c3d2791656dbd6ad1e1
+dockerfile-parse @ https://github.com/containerbuildsystem/dockerfile-parse/archive/b6230230987950cfb16d8858c6f9a9642f4d0952.tar.gz \
+    --hash=sha256:e32de5bfe6f9eaa41e11760c5e4199f27c911d413a8cb25056a6690ac9639be2
+cachetools @ git+https://github.com/tkem/cachetools@ab1b0c3b0e6d4e1d28f9648e91f0c4875b5b31c7
